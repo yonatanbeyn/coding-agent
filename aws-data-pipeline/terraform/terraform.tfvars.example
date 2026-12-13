@@ -1,0 +1,9 @@
+aws_region      = "us-east-1"
+project_name    = "orders-pipeline"
+environment     = "dev"
+schedule_cron   = "cron(0 2 * * ? *)"
+enable_schedule = true
+
+tags = {
+  Owner = "data-engineering"
+}

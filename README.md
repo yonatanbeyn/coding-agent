@@ -257,3 +257,7 @@ You> The tests in ./auth are failing, find and fix the issue
 - Python 3.11+
 - At least one of: `ANTHROPIC_API_KEY`, `OPENAI_API_KEY`, or Ollama running locally
 - AWS tools require `boto3` and configured AWS credentials (optional)
+
+## AWS Data Pipeline
+
+See [`aws-data-pipeline/`](aws-data-pipeline/README.md) for a Terraform-defined S3 → Glue (Crawlers, Data Catalog, ETL) → Athena pipeline, with an architecture-flow README.
